@@ -1,0 +1,15 @@
+Success probabilities for three sums of independent Bernoulli trials.
+Target statement: the conjecture in Remark 1.2, page 1142 of
+https://doi.org/10.1214/aoap/1037125856
+
+The three examples below arise from this computational search
+and do not appear in the cited paper.
+
+Use one trial of probability p and N further trials of probability q.
+The m range includes both endpoints. The approximating binomial has
+m trials and success probability (p + N*q)/m.
+
+p           N      q             m
+57/1000     3000   133/750000    97..101
+999/1000    1000   1/50          316..317
+426/1000    396    17/1000       168..169

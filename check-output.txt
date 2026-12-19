@@ -1,0 +1,13 @@
+Controls: d_2 = 8/25 and the equal-probability minimum is zero.
+n=3001  mean=589/1000  ratio=360375/3473  m0=103
+m=97..101  floor(10^18 d_m) = [61870715915428, 48888177713407, 48888405154058, 48888175250969, 55554279969041]
+d_98 vs d_97  predicted <=  observed <
+d_99 vs d_98  predicted <=  observed >
+d_100 vs d_99  predicted <=  observed <
+d_101 vs d_100  predicted <=  observed >
+n=1001  mean=20999/1000  ratio=40087091/127091  m0=315
+m=316..317  floor(10^18 d_m) = [2665077925632860, 2654938869130564]
+d_317 vs d_316  predicted >=  observed <
+n=397  mean=3579/500  ratio=1423249/8220  m0=173
+m=168..169  floor(10^18 d_m) = [997654573856813, 1001892453589859]
+d_169 vs d_168  predicted <=  observed >
